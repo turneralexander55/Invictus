@@ -1,6 +1,6 @@
 # Copied from the AUR: https://aur.archlinux.org/zen-browser-bin.git
-# aur-commit: 5c3a0873b226dbeff1d3603a0e646c4fddef8bf9 (1.25b-1, 2026-11-29)
-# Reviewed 2026-11-30 by Autobump (first copy by Vulcan 2 for the ISO):
+# aur-commit: b7697508f96d13d1f0c177d3704701b4fe271f2e (1.25.1b-1, 2026-12-05)
+# Reviewed 2026-12-05 by Autobump (first copy by Vulcan 2 for the ISO):
 # repackages Zen's own x86_64 release tarball from GitHub into /opt, with a
 # launcher, a desktop file and policies.json (turns off Zen's self-update;
 # pacman updates it). No build step, no install scripts. Zen publishes no
@@ -24,7 +24,7 @@
 pkgname=zen-browser-bin
 _pkgname=zen-browser
 _desktopname=zen
-pkgver=1.25b
+pkgver=1.25.1b
 pkgrel=1
 pkgdesc="Official package for Zen, a privacy-focused, feature packed Firefox-based web browser"
 arch=('x86_64')
@@ -48,7 +48,7 @@ source=("$_pkgname.sh"
 sha256sums=('642bcde5b15fddb712d10ed53299781108a265432237ab27a96c5c5c489718db'
             'bfb347f0e0f6baccaf3b7b51b19a25e5b745d836734cec38611b32af842897f6'
             'fd9572d178ea1a5edf427ca85bad3fb2d83be2e250e62bad13951d70d977bd0f')
-sha256sums_x86_64=('22190b923a53ef564d2372eb03855f327c73612b827dfa9f0a2f958611efaefd')
+sha256sums_x86_64=('366cc544f6b4b041815e7f4752edc2b491e6a8b0a943d2bcb04fe7cd945aff29')
 
 
 package() {
