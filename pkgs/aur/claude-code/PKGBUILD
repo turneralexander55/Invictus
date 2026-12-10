@@ -1,6 +1,6 @@
 # Copied from the AUR: https://aur.archlinux.org/claude-code.git
-# aur-commit: 0cc0bfb09dd3338425c5c04ffa3443b2c3eee50b (2.1.340-1, 2026-12-08)
-# Reviewed 2026-12-09 by Autobump: installs Anthropic's prebuilt x86_64
+# aur-commit: 8652e7ce6da862395cd63066d577db96ace821e1 (2.1.341-1, 2026-12-09)
+# Reviewed 2026-12-10 by Autobump: installs Anthropic's prebuilt x86_64
 # binary from downloads.claude.ai into /opt with a /usr/bin wrapper that
 # turns off Claude Code's self-update (pacman updates it). No build step,
 # no install scripts. The AUR repo is updated by a bot every release
@@ -26,7 +26,7 @@
 # Automation repository: https://github.com/fabifont/claude-code-aur
 
 pkgname=claude-code
-pkgver=2.1.340
+pkgver=2.1.341
 pkgrel=1
 pkgdesc="An agentic coding tool that lives in your terminal"
 arch=('x86_64')
@@ -55,9 +55,9 @@ source_x86_64=("claude-${pkgver}-x86_64::${_dl}/linux-x64/claude")
 validpgpkeys=('31DDDE24DDFAB679F42D7BD2BAA929FF1A7ECACE') # Anthropic Claude Code Release Signing <security@anthropic.com>
 
 sha256sums=('4a4cc1762fb1d992a66347dcf94c60a27d328391d8074c13e8ae9d5c4182413b'
-            '5cf64d7403840df990adeb9e27d962cdb6288378fbb18608d0b5abca308f2ff0'
-            '994f2dd00d7d21c208fdd8fa02f617e0430d033aadc2b8611e373127b3b2d08d')
-sha256sums_x86_64=('cbb5466c580f0d0dbff671571eba215867736d43af8e7b894446fd4393aac5b4')
+            '37dfc0ea406d5fa1e0c238f5d46a8f2eb33b1b4d7f4b53454dd3475cd109716f'
+            '69cd78ade8fdeb68d99845ef2886908fe8de223abbb4ad668de9a169af5cfeee')
+sha256sums_x86_64=('7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa')
 
 prepare() {
 	# Invictus: the binary must be the one the signed manifest names.
